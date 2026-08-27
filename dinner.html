@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dinner — Saravana Mess</title>
+  <link href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Tiro+Tamil:ital@0;1&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="code.css"/>
+  <link rel="stylesheet" href="home.css"/>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <img src="logo.webp" alt="Saravana Mess" class="hotel-logo"/>
+      <p class="hotel-tagline">Veg & Non Veg · Traditional Cuisine</p>
+    </div>
+  </header>
+
+  <div class="back-bar">
+    <button class="back-btn" onclick="window.location.href='index.html'">← Back</button>
+    <span class="back-title">Dinner</span>
+  </div>
+
+  <nav class="cat-nav">
+    <button class="cat-btn active" onclick="filterCat('all', this)">All</button>
+    <button class="cat-btn" onclick="filterCat('tiffin', this)">Tiffin</button>
+    <button class="cat-btn" onclick="filterCat('dosa', this)">Dosa</button>
+    <button class="cat-btn" onclick="filterCat('parota', this)">Parota</button>
+  </nav>
+
+  <main class="menu-main">
+    <div class="section-banner">
+      <span class="leaf">🍃</span>
+      <span class="banner-text">Dinner</span>
+      <span class="leaf">🍃</span>
+    </div>
+    <div class="menu-grid" id="menuGrid"></div>
+  </main>
+
+  <footer>
+    <p>🌿 All items freshly prepared &nbsp;|&nbsp; Saravana Mess</p>
+  </footer>
+
+  <script src="dinner.js"></script>
+</body>
+</html>

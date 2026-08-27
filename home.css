@@ -1,0 +1,165 @@
+/* ── HOME PAGE ── */
+.home-welcome {
+  text-align: center;
+  padding: 2.5rem 1rem 1rem;
+  position: relative;
+}
+
+.home-welcome::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 50%;
+  transform: translateX(-50%);
+  width: 1px;
+  height: 40px;
+  background: linear-gradient(to bottom, var(--gold), transparent);
+}
+
+.welcome-title {
+  font-family: 'Yatra One', cursive;
+  font-size: 2rem;
+  color: #1b5e20;
+  margin-bottom: 0.4rem;
+  text-shadow: 0 1px 3px rgba(27,94,32,0.1);
+}
+
+.welcome-sub {
+  font-size: 0.9rem;
+  color: #4a7c4e;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  font-weight: 300;
+}
+
+/* ── DECORATIVE DIVIDER ── */
+.home-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  padding: 1rem 2rem;
+  color: #b8860b;
+  font-size: 1rem;
+  opacity: 0.6;
+}
+
+.home-divider::before,
+.home-divider::after {
+  content: '';
+  flex: 1;
+  max-width: 80px;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #b8860b);
+}
+
+.home-divider::after {
+  background: linear-gradient(to left, transparent, #b8860b);
+}
+
+/* ── MEAL CARDS ── */
+.meal-cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1rem 1.5rem 3rem;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.meal-card {
+  background: linear-gradient(135deg, #ffffff 0%, #f0f7f0 100%);
+  border: 2px solid rgba(27,94,32,0.2);
+  border-left: 5px solid #1b5e20;
+  border-radius: 0px;
+  padding: 1.6rem 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 4px 16px rgba(27,94,32,0.08);
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.meal-card::after {
+  content: '›';
+  position: absolute;
+  right: 1.2rem;
+  font-size: 1.5rem;
+  color: #1b5e20;
+  opacity: 0.4;
+  transition: all 0.3s;
+}
+
+.meal-card:hover {
+  background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+  border-left-color: #b8860b;
+  transform: translateX(6px);
+  box-shadow: 0 8px 28px rgba(27,94,32,0.15);
+}
+
+.meal-card:hover::after {
+  right: 0.8rem;
+  opacity: 1;
+  color: #b8860b;
+}
+
+.meal-emoji {
+  font-size: 2.8rem;
+  flex-shrink: 0;
+}
+
+.meal-info {
+  flex: 1;
+  text-align: left;
+}
+
+.meal-name {
+  font-family: 'Yatra One', cursive;
+  font-size: 1.5rem;
+  color: #1b5e20;
+  margin-bottom: 0.2rem;
+}
+
+.meal-time {
+  font-size: 0.75rem;
+  color: #4a7c4e;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* ── BACK BAR ── */
+.back-bar {
+  background: linear-gradient(90deg, #0a2e0f, #1b5e20);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem 1.2rem;
+  border-bottom: 2px solid var(--gold);
+}
+
+.back-btn {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.25);
+  color: #ffffff;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.back-btn:hover { background: rgba(255,255,255,0.2); }
+
+.back-title {
+  font-family: 'Yatra One', cursive;
+  font-size: 1.2rem;
+  color: #ffffff;
+}
